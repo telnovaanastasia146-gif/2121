@@ -1,0 +1,9 @@
+body {font-family: Arial, sans-serif; margin: 30px; color:#333; background:#fafbfc;}
+h1 {color: #3a3a3a;}
+form {margin-bottom: 25px;}
+input[type="text"] {padding: 7px; width: 300px; border-radius: 5px; border: 1px solid #bbbbbb; margin-right: 10px;}
+button {padding: 7px 18px; border: none; background: #3477f4; color: #fff; border-radius: 5px;}
+button:hover {background: #2453a6;}
+.info-block {background: #f2f2f2; border-radius: 7px; padding: 16px; margin-top: 25px;}
+ul {margin: 0; padding-left: 18px;}
+em {color:#888;}

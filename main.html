@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Система анализа сообщений</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Система анализа сообщений</h1>
+    <form method="post" action="">
+        <input type="text" name="search_all" placeholder="Введите строку или дату (YYYY-MM-DD HH:MM:SS)">
+        <button type="submit">Отправить</button>
+    </form>
+
+    {% if a and ls %}
+    <div class="info-block">
+        <h2>История сообщений:</h2>
+        <ul>
+            {% for item in a %}
+                <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    <div class="info-block">
+        <b>Самое частое сообщение:</b>
+        <span>
+            {{ most_frequent_word }} (встречается {{ ls[most_frequent_word] }} раз(а))
+        </span>
+    </div>
+    {% endif %}
+    <div class="info-block">
+        <b>Даты:</b><br>
+        {% if most_time %}
+            {{ most_time }} (встречается {{ most_count }} раз(а))
+        {% else %}
+            <em>Корректное время не найдено среди ввода.</em>
+        {% endif %}
+    </div>
+</body>
+</html>
